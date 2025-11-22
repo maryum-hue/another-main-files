@@ -1,0 +1,124 @@
+Folder PATH listing
+Volume serial number is 9E69-5695
+C:.
+|   about.html
+|   contact.html
+|   index.html
+|   one-page.html
+|   prepros-6.config
+|   services.html
+|   structure.txt
+|   
++---assets
+|   +---css
+|   |       flex-slider.css
+|   |       fontawesome.css
+|   |       owl.css
+|   |       Style.css.css
+|   |       
+|   +---fonts
+|   |       Flaticon.woff
+|   |       flexslider-icon.eot
+|   |       flexslider-icon.svg
+|   |       flexslider-icon.ttf
+|   |       flexslider-icon.woff
+|   |       fontawesome-webfont.eot
+|   |       fontawesome-webfont.svg
+|   |       fontawesome-webfont.ttf
+|   |       fontawesome-webfont.woff
+|   |       fontawesome-webfont.woff2
+|   |       FontAwesome.otf
+|   |       slick.eot
+|   |       slick.svg
+|   |       slick.ttf
+|   |       slick.woff
+|   |       
+|   +---images
+|   |       20251112_2351_image.png
+|   |       About us back.jpg
+|   |       about us img.jpg
+|   |       about.jpg
+|   |       Banner 10.jpg
+|   |       Banner 11.jpg
+|   |       banner 5.jpg
+|   |       Banner 7.jpg
+|   |       banner-bg.jpg
+|   |       Bussines card.jpg
+|   |       Bussiness card.png
+|   |       card1.jpg
+|   |       Card2.jpg
+|   |       card3.jpg
+|   |       card4.jpg
+|   |       card4.png
+|   |       client-01.png
+|   |       Cyber Advisory.jpg
+|   |       cyber resilance 1.png
+|   |       cyber resilance 3.png
+|   |       cyber resilance 4.jpg
+|   |       Cyber Resilience 2.jpg
+|   |       Cyber Resilience.jpg
+|   |       Cybrcortex Logo Design ico.ico
+|   |       Cybrcortex Logo Design.pdf
+|   |       Cybrcortex Logo Design.png
+|   |       Cybrcortex_Logo_Design-removebg-preview.png
+|   |       Cybrcortex_Logo_Design-removebg.png
+|   |       Cybrcotex logo.jpg
+|   |       Cybrcotex_logo.png
+|   |       feature-01.png
+|   |       footer-bg.jpg
+|   |       heading-bg.jpg
+|   |       more-info.jpg
+|   |       our-team.jpg
+|   |       person-working-html-computer.jpg
+|   |       pricing-bg.jpg
+|   |       services 1.png
+|   |       services 3.jpg
+|   |       services 3.png
+|   |       services image 3.jpg
+|   |       team-01.jpg
+|   |       team-02.jpg
+|   |       team-03.jpg
+|   |       team_01.jpg
+|   |       team_02.jpg
+|   |       team_03.jpg
+|   |       trusted-01.png
+|   |       
+|   \---js
+|           accordions.js
+|           custom.js
+|           jquery.singlePageNav.min.js
+|           owl.js
+|           slick.js
+|           
++---css
+|       flex-slider.css
+|       fontawesome.css
+|       owl.css
+|       Style.css.css
+|       
+\---vendor
+    +---bootstrap
+    |   +---css
+    |   |       bootstrap.css
+    |   |       bootstrap.css.map
+    |   |       bootstrap.min.css
+    |   |       bootstrap.min.css.map
+    |   |       
+    |   \---js
+    |           bootstrap.bundle.js
+    |           bootstrap.bundle.js.map
+    |           bootstrap.bundle.min.js
+    |           bootstrap.bundle.min.js.map
+    |           bootstrap.js
+    |           bootstrap.js.map
+    |           bootstrap.min.js
+    |           bootstrap.min.js.map
+    |           
+    \---jquery
+            jquery.js
+            jquery.min.js
+            jquery.min.map
+            jquery.slim.js
+            jquery.slim.min.js
+            jquery.slim.min.map
+            
